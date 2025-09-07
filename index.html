@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      height: 100vh;
+      background: #f5f5f5;
+    }
+    img {
+      width: 150px;
+      margin-bottom: 20px;
+    }
+    button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+        
+
+    </style>
+</head>
+<body>
+    
+
+    <div class="bulb">
+       <img src="bulb off.jpg" alt=""><br><br>
+      <button onclick="on()">Bulb On</button>
+       <button onclick="off()">Bulb Off</button>
+    </div>
+
+    <script>
+
+    let img = document.getElementsByTagName('img')[0]; 
+
+    function on() {
+      img.src = "bulb on.png";
+    }
+
+    function off() {
+      img.src = "bulb off.jpg";
+    }
+
+
+
+
+
+    </script>
+
+
+</body>
+</html>
